@@ -4,7 +4,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\Api\UsersController;
 use App\Http\Controllers\Api\ProductsController;
-//use App\Http\Controllers\Api\CategoriesController;
+use App\Http\Controllers\Api\CategoriesController;
 
 
 Route::Post('/register',[UsersController::class,"register"]);

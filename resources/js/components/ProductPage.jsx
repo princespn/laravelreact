@@ -178,7 +178,7 @@ export const ProductPage = () => {
                 </button>
               </div>
             </form>
-            <button id="generateReport" type="button" onClick={handleAddProductClick} class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modalGenerateReport">
+            <button id="generateReport" type="button" onClick={handleAddProductClick} className="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modalGenerateReport">
                       Add Product
                     </button>
           </div>
@@ -193,7 +193,6 @@ export const ProductPage = () => {
                 <th>Product Name</th>
                 <th>User Name</th>
                 <th>Category Name</th>
-                <th>Product Description</th>
                 <th>Product Price</th>
                 <th>Action</th>
               </tr>
@@ -204,8 +203,7 @@ export const ProductPage = () => {
                   <td>{index + 1}</td>
                   <td>{product.name}</td>
                   <td>{product.user.name}</td>
-                  <td>{product.category.name}</td>
-                  <td>{product.discription}</td>
+                  <td>{product.categories.name}</td>
                   <td>{product.price}</td>
                   <td>
                     <button className="btn btn-primary" onClick={() => handleEditClick(product)}>Edit</button>
