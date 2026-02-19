@@ -8,6 +8,7 @@ import { DashboardPage } from '../components/DashboardPage';
 import { ProductPage } from '../components/ProductPage';
 import { LogoutPage } from '../components/LogoutPage';
 import { CategoriesPage } from '../components/CategoriesPage';
+import  HomePage from '../components/mainsite/Homepage';
 
 // 🔐 Auth guard for Sanctum
 const PrivateRoute = ({ children }) => {
@@ -20,7 +21,7 @@ const Index = () => {
     <Routes>
 
       {/* Public Routes */}
-      <Route path="/" element={<LoginPage />} />
+      <Route path="/" element={<HomePage />} />
       <Route path="/login" element={<LoginPage />} />
       <Route path="/register" element={<RegisterPage />} />
       <Route path="/about" element={<About />} />
